@@ -1,0 +1,174 @@
+
+{% extends "base.html" %}
+
+{% block title %}Security Center | BORA+{% endblock %}
+
+{% block scripts %}
+
+<script defer
+        src="{{ url_for('static', filename='seguranca.js') }}">
+</script>
+
+{% endblock %}
+
+{% block content %}
+
+<div class="security-dashboard">
+
+    <section class="dashboard container">
+
+        <div class="dashboard-heading">
+
+            <div>
+
+                <span class="eyebrow">SECURITY OPERATIONS</span>
+
+                <h1>Proteção em tempo real.</h1>
+
+                <p id="server-status" role="status">
+                    Consultando servidor...
+                </p>
+
+            </div>
+
+            <button id="security-refresh"
+                    class="button button-primary">
+
+                Atualizar
+
+            </button>
+
+        </div>
+
+        <div class="metrics-grid security-metrics">
+
+            <article class="metric-card">
+
+                <span>Alertas registrados</span>
+
+                <strong id="alert-count">—</strong>
+
+            </article>
+
+            <article class="metric-card">
+
+                <span>IPs bloqueados</span>
+
+                <strong class="status-red" id="blocked-count">—</strong>
+
+            </article>
+
+            <article class="metric-card">
+
+                <span>Reservas íntegras</span>
+
+                <strong class="status-green" id="valid-count">—</strong>
+
+            </article>
+
+            <article class="metric-card">
+
+                <span>Reservas adulteradas</span>
+
+                <strong class="status-orange" id="invalid-count">—</strong>
+
+            </article>
+
+        </div>
+
+        <article class="panel">
+
+            <h2>Tecnologias de proteção</h2>
+
+            <div class="technology-list">
+
+                <div>
+
+                    <span>HTTPS / TLS</span>
+
+                    <strong id="tls-status">Verificando</strong>
+
+                </div>
+
+                <div>
+
+                    <span>Fernet Encryption</span>
+
+                    <strong>Implementado</strong>
+
+                </div>
+
+                <div>
+
+                    <span>HMAC-SHA256</span>
+
+                    <strong>Implementado</strong>
+
+                </div>
+
+                <div>
+
+                    <span>IP Rate Limiting</span>
+
+                    <strong>Implementado</strong>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>IPs temporariamente bloqueados</h2>
+
+            <div class="table-wrapper">
+
+                <table class="data-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Endereço IP</th>
+
+                            <th>Tempo restante</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="blocked-table"></tbody>
+
+                </table>
+
+            </div>
+
+        </article>
+
+        <article class="panel">
+
+            <div class="panel-heading">
+
+                <h2>Registro de segurança</h2>
+
+                <span class="live-indicator">
+
+                    Atualização a cada 5 segundos
+
+                </span>
+
+            </div>
+
+            <pre id="security-logs"
+                 class="security-logs">Carregando...</pre>
+
+        </article>
+
+        <p id="last-update" class="last-update"></p>
+
+    </section>
+
+</div>
+
+{% endblock %}

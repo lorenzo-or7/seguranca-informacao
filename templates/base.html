@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="csrf-token" content="{{ csrf_token }}">
+
+    <title>{% block title %}BORA+{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='dashboard.css') }}">
+
+    {% block scripts %}{% endblock %}
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="navbar container app-navbar">
+
+            <a href="/" class="logo">
+                BORA<span>+</span>
+            </a>
+
+            <div class="app-navigation">
+
+                <a href="/">Início</a>
+
+                <a href="/reservas">Reservas</a>
+
+                {% if session.get("admin") %}
+
+                    <a href="/admin">Administração</a>
+
+                    <a href="/seguranca">Segurança</a>
+
+                    <form action="/logout" method="POST">
+
+                        <input type="hidden"
+                               name="csrf_token"
+                               value="{{ csrf_token }}">
+
+                        <button class="logout-button"
+                                type="submit">
+                            Sair
+                        </button>
+
+                    </form>
+
+                {% else %}
+
+                    <a href="/login">
+                        Área administrativa
+                    </a>
+
+                {% endif %}
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="app-main">
+
+        {% block content %}{% endblock %}
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-bottom">
+
+            <span>Copyright © 2026 BORA+.</span>
+
+            <span>Engenharia de Software · PUCPR</span>
+
+            <span>Brasil</span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

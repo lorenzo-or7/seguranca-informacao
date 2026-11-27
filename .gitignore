@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv*/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+certificates/
+data/
+logs/
+*.db
+*.log
+*.key
+*.pem

@@ -1,0 +1,169 @@
+
+{% extends "base.html" %}
+
+{% block title %}Administração | BORA+{% endblock %}
+
+{% block scripts %}
+
+<script defer
+        src="{{ url_for('static', filename='admin.js') }}">
+</script>
+
+{% endblock %}
+
+{% block content %}
+
+<section class="dashboard container">
+
+    <div class="dashboard-heading">
+
+        <div>
+
+            <span class="eyebrow">MANAGEMENT CENTER</span>
+
+            <h1>Visão geral.</h1>
+
+            <p>Gerencie suas reservas em um só lugar.</p>
+
+        </div>
+
+        <a href="/seguranca" class="button button-primary">
+
+            Central de segurança
+
+        </a>
+
+    </div>
+
+    <div class="metrics-grid">
+
+        <article class="metric-card">
+
+            <span>Total de reservas</span>
+
+            <strong id="total-reservas">—</strong>
+
+        </article>
+
+        <article class="metric-card">
+
+            <span>Confirmadas</span>
+
+            <strong id="total-confirmadas">—</strong>
+
+        </article>
+
+        <article class="metric-card">
+
+            <span>Check-ins realizados</span>
+
+            <strong id="total-utilizadas">—</strong>
+
+        </article>
+
+    </div>
+
+    <article class="panel">
+
+        <div class="panel-heading">
+
+            <h2>Realizar check-in</h2>
+
+        </div>
+
+        <form id="checkin-form">
+
+            <div class="form-group">
+
+                <label for="reservation-id">
+
+                    Identificador da reserva
+
+                </label>
+
+                <input type="text"
+                       id="reservation-id"
+                       placeholder="Informe o ID da reserva"
+                       maxlength="100"
+                       required>
+
+            </div>
+
+            <button type="submit"
+                    class="button button-primary"
+                    id="checkin-button">
+
+                Validar entrada
+
+            </button>
+
+        </form>
+
+        <div id="checkin-message"
+             class="form-message"
+             role="status"
+             hidden>
+        </div>
+
+    </article>
+
+    <article class="panel">
+
+        <div class="panel-heading">
+
+            <h2>Gerenciamento de reservas</h2>
+
+            <button id="refresh-button"
+                    class="button button-secondary">
+
+                Atualizar
+
+            </button>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="search">Buscar reserva</label>
+
+            <input id="search"
+                   type="search"
+                   placeholder="Nome, evento ou ID">
+
+        </div>
+
+        <p id="table-message" role="status"></p>
+
+        <div class="table-wrapper">
+
+            <table class="data-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Participante</th>
+
+                        <th>Evento</th>
+
+                        <th>Status</th>
+
+                        <th>Integridade</th>
+
+                        <th>Ação</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="reservations-table"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+</section>
+
+{% endblock %}

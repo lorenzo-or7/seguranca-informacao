@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="BORA+ — Descubra eventos, reserve experiências e aproveite com segurança.">
+
+    <meta name="theme-color" content="#000000">
+
+    <title>BORA+ | Viva mais.</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script defer
+            src="{{ url_for('static', filename='script.js') }}">
+    </script>
+</head>
+
+<body>
+
+    <!-- NAVEGAÇÃO -->
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Navegação principal">
+
+            <a href="#inicio" class="logo" aria-label="BORA+ início">
+                BORA<span>+</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+            </button>
+
+
+<ul class="nav-links" id="nav-links">
+
+    <li>
+        <a href="/">Início</a>
+    </li>
+
+    <li>
+        <a href="#experiencia">Experiência</a>
+    </li>
+
+    <li>
+        <a href="#eventos">Eventos</a>
+    </li>
+
+    <li>
+        <a href="#seguranca">Segurança</a>
+    </li>
+
+    <li>
+        <a href="/reservas">Reservas</a>
+    </li>
+
+    <li>
+        <a href="/login">Administração</a>
+    </li>
+
+</ul>
+
+
+            <a href="#reservar" class="nav-action">
+                Reservar
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content container">
+
+                <span class="eyebrow reveal">
+                    UMA NOVA FORMA DE VIVER
+                </span>
+
+                <h1 class="reveal">
+                    Viva mais.<br>
+                    Preocupe-se menos.
+                </h1>
+
+                <p class="hero-description reveal">
+                    Descubra experiências incríveis.
+                    Reserve com facilidade.
+                    Aproveite com segurança.
+                </p>
+
+                <div class="actions reveal">
+
+                    <a href="#eventos" class="button button-primary">
+                        Explorar eventos
+                    </a>
+
+                    <a href="#experiencia" class="text-link">
+                        Saiba mais <span aria-hidden="true">›</span>
+                    </a>
+
+                </div>
+
+                <!-- MOCKUP VISUAL -->
+
+                <div class="hero-visual reveal" aria-hidden="true">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="experience-ticket">
+
+                        <div class="ticket-top">
+                            <span class="ticket-logo">BORA+</span>
+                            <span class="ticket-edition">01 / 01</span>
+                        </div>
+
+                        <div class="ticket-content">
+                            <span>EXPERIENCE PASS</span>
+
+                            <h2>
+                                Sua próxima<br>
+                                experiência.
+                            </h2>
+                        </div>
+
+                        <div class="ticket-bottom">
+
+                            <div class="ticket-status">
+                                <span class="status-dot"></span>
+                                Reserva protegida
+                            </div>
+
+                            <div class="barcode"></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIÊNCIA -->
+
+        <section class="section experience" id="experiencia">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">A EXPERIÊNCIA BORA+</span>
+
+                    <h2>
+                        Tudo o que você precisa.<br>
+                        Em um só lugar.
+                    </h2>
+
+                    <p>
+                        Menos complicações. Mais momentos inesquecíveis.
+                    </p>
+
+                </div>
+
+                <div class="bento-grid">
+
+                    <article class="bento-card bento-large reveal">
+
+                        <span class="card-label">DESCUBRA</span>
+
+                        <h3>
+                            O melhor da cidade.<br>
+                            Ao seu alcance.
+                        </h3>
+
+                        <p>
+                            Explore festas, shows e experiências
+                            em Curitiba.
+                        </p>
+
+                        <div class="discovery-visual" aria-hidden="true">
+                            <div class="orbit orbit-one"></div>
+                            <div class="orbit orbit-two"></div>
+                            <div class="orbit orbit-three"></div>
+                            <span class="orbit-center">B+</span>
+                        </div>
+
+                    </article>
+
+                    <article class="bento-card reveal">
+
+                        <span class="card-label">RESERVAS</span>
+
+                        <h3>
+                            Simples assim.
+                        </h3>
+
+                        <p>
+                            Reserve sua próxima experiência
+                            em poucos passos.
+                        </p>
+
+                        <div class="mini-ticket" aria-hidden="true">
+                            <span>BORA+</span>
+                            <strong>✓</strong>
+                            <small>Reserva confirmada</small>
+                        </div>
+
+                    </article>
+
+                    <article class="bento-card bento-dark reveal">
+
+                        <span class="card-label">PRIVACIDADE</span>
+
+                        <h3>
+                            Sua segurança.<br>
+                            Nossa prioridade.
+                        </h3>
+
+                        <p>
+                            Documento criptografado e comunicação
+                            protegida por HTTPS.
+                        </p>
+
+                        <svg class="feature-icon"
+                             viewBox="0 0 100 100"
+                             fill="none"
+                             aria-hidden="true">
+
+                            <path d="M50 8L85 22V48C85 70 70 86 50 94C30 86 15 70 15 48V22L50 8Z"
+                                  stroke="currentColor"
+                                  stroke-width="3"/>
+
+                            <rect x="34" y="43"
+                                  width="32" height="25"
+                                  rx="6"
+                                  stroke="currentColor"
+                                  stroke-width="3"/>
+
+                            <path d="M40 43V34A10 10 0 0 1 60 34V43"
+                                  stroke="currentColor"
+                                  stroke-width="3"/>
+
+                        </svg>
+
+                    </article>
+
+                    <article class="bento-card bento-wide reveal">
+
+                        <span class="card-label">CHECK-IN</span>
+
+                        <h3>
+                            Entre. Aproveite. Repita.
+                        </h3>
+
+                        <p>
+                            Validação de integridade das reservas
+                            e acesso administrativo protegido.
+                        </p>
+
+                        <div class="checkin-visual" aria-hidden="true">
+                            <div class="check-circle">✓</div>
+                            <strong>Check-in realizado</strong>
+                            <span>Reserva validada</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EVENTOS -->
+
+        <section class="section events-section" id="eventos">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">ENCONTRE SEU MOMENTO</span>
+
+                    <h2>Experiências que conectam.</h2>
+
+                    <p>
+                        Explore nosso catálogo demonstrativo de eventos.
+                    </p>
+
+                </div>
+
+                <div class="events-grid">
+
+                    <article class="event-card reveal">
+
+                        <div class="event-image event-night">
+                            <span class="event-tag">NIGHTLIFE</span>
+                            <span class="event-art">NIGHT.</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-location">Curitiba, PR</span>
+
+                            <h3>BORA Night</h3>
+
+                            <p>
+                                Música, energia e uma noite inesquecível.
+                            </p>
+
+                            <a href="#reservar"
+                               class="text-link event-select"
+                               data-event="BORA Night">
+                                Reservar ›
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="event-card reveal">
+
+                        <div class="event-image event-live">
+                            <span class="event-tag">MÚSICA</span>
+                            <span class="event-art">LIVE.</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-location">Curitiba, PR</span>
+
+                            <h3>BORA Live</h3>
+
+                            <p>
+                                Sinta a intensidade da música ao vivo.
+                            </p>
+
+                            <a href="#reservar"
+                               class="text-link event-select"
+                               data-event="BORA Live">
+                                Reservar ›
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="event-card reveal">
+
+                        <div class="event-image event-sunset">
+                            <span class="event-tag">EXPERIÊNCIA</span>
+                            <span class="event-art">SUN.</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-location">Curitiba, PR</span>
+
+                            <h3>BORA Sunset</h3>
+
+                            <p>
+                                Bons momentos do início ao pôr do sol.
+                            </p>
+
+                            <a href="#reservar"
+                               class="text-link event-select"
+                               data-event="BORA Sunset">
+                                Reservar ›
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SEGURANÇA -->
+
+        <section class="section security-section" id="seguranca">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">SEGURANÇA POR DESIGN</span>
+
+                    <h2>
+                        Proteção em cada etapa.
+                    </h2>
+
+                    <p>
+                        Tecnologia desenvolvida para proteger
+                        suas reservas e a integridade dos dados.
+                    </p>
+
+                </div>
+
+                <div class="specifications">
+
+                    <article class="specification reveal">
+
+                        <span class="spec-value">TLS</span>
+
+                        <h3>Conexão protegida</h3>
+
+                        <p>
+                            Comunicação criptografada entre
+                            cliente e servidor.
+                        </p>
+
+                    </article>
+
+                    <article class="specification reveal">
+
+                        <span class="spec-value">Fernet</span>
+
+                        <h3>Criptografia</h3>
+
+                        <p>
+                            Proteção do documento armazenado
+                            no banco de dados.
+                        </p>
+
+                    </article>
+
+                    <article class="specification reveal">
+
+                        <span class="spec-value">HMAC</span>
+
+                        <h3>Integridade</h3>
+
+                        <p>
+                            Detecção de alterações indevidas
+                            nas reservas.
+                        </p>
+
+                    </article>
+
+                    <article class="specification reveal">
+
+                        <span class="spec-value">429</span>
+
+                        <h3>Proteção ativa</h3>
+
+                        <p>
+                            Bloqueio temporário de IPs após
+                            repetidas requisições inválidas.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO DE RESERVA -->
+
+        <section class="section reservation-section" id="reservar">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">SEU PRÓXIMO MOMENTO</span>
+
+                    <h2>Pronto para ir?</h2>
+
+                    <p>
+                        Sua próxima experiência começa agora.
+                    </p>
+
+                </div>
+
+                <form class="reservation-form reveal"
+                      id="reservation-form">
+
+                    <h3>Realizar reserva</h3>
+
+                    <div class="form-group">
+
+                        <label for="nome">Nome</label>
+
+                        <input type="text"
+                               id="nome"
+                               name="nome"
+                               maxlength="100"
+                               placeholder="Seu nome completo"
+                               required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="evento">Evento</label>
+
+                        <select id="evento" name="evento" required>
+
+                            <option value="">Selecione um evento</option>
+                            <option value="BORA Night">BORA Night</option>
+                            <option value="BORA Live">BORA Live</option>
+                            <option value="BORA Sunset">BORA Sunset</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="documento">Documento fictício</label>
+
+                        <input type="text"
+                               id="documento"
+                               name="documento"
+                               maxlength="100"
+                               autocomplete="off"
+                               placeholder="Ex.: TESTE123"
+                               required>
+
+                    </div>
+
+                    <p class="form-note">
+                        Ambiente acadêmico. Não utilize documentos reais.
+                        O documento informado será armazenado de forma
+                        criptografada.
+                    </p>
+
+                    <button type="submit"
+                            class="button button-primary submit-button"
+                            id="submit-button">
+                        Confirmar reserva
+                    </button>
+
+                    <div id="form-message"
+                         class="form-message"
+                         role="status"
+                         aria-live="polite"
+                         tabindex="-1"
+                         hidden>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p class="footer-note">
+                BORA+ é um projeto acadêmico voltado à engenharia
+                de software e à segurança da informação.
+                Os eventos apresentados são demonstrativos.
+            </p>
+
+            <div class="footer-grid">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#inicio">Início</a>
+                    <a href="#eventos">Eventos</a>
+                    <a href="#reservar">Reservas</a>
+                </div>
+
+                <div>
+                    <h4>Tecnologia</h4>
+                    <a href="#seguranca">Segurança</a>
+                    <a href="#seguranca">Criptografia</a>
+                    <a href="#seguranca">Privacidade</a>
+                </div>
+
+                <div>
+                    <h4>Sobre</h4>
+                    <a href="#experiencia">BORA+</a>
+                    <span>Engenharia de Software</span>
+                    <span>PUCPR</span>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <span>
+                    Copyright © <span id="current-year">2026</span>
+                    BORA+. Todos os direitos reservados.
+                </span>
+
+                <span>Brasil</span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
